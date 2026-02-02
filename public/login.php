@@ -62,9 +62,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         <p style="margin-top: 15px;">Don't have an account? <a href="signup.php">Sign up here</a></p>
         
         <hr style="margin: 20px 0;">
-        <p><strong>Admin Login:</strong><br>
-        Email: admin@admin.com<br>
-        Password: admin123</p>
+
     </div>
 </div>
 
