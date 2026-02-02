@@ -6,7 +6,7 @@ $sql = "SELECT * FROM vehicles ORDER BY id DESC";
 $result = $conn->query($sql);
 ?>
 
-<h2>🚗 Available Vehicles</h2>
+<h2>Available Vehicles</h2>
 
 <?php if (isset($_GET['msg'])): ?>
     <div class="message success"><?php echo htmlspecialchars($_GET['msg']); ?></div>
@@ -18,7 +18,7 @@ $result = $conn->query($sql);
             <div class="vehicle-icon">
                 <?php
                 // Show icon based on type
-                $icons = ['Car' => '🚗', 'SUV' => '🚙', 'Bike' => '🏍️', 'Scooter' => '🛵', 'Van' => '🚐'];
+                $icons = ['Car' => '🚘', 'SUV' => '🚙', 'Bike' => '🏍️', 'Scooter' => '🛵', 'Van' => '🚐'];
                 echo isset($icons[$row['type']]) ? $icons[$row['type']] : '🚗';
                 ?>
             </div>

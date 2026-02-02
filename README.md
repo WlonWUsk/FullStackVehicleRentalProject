@@ -62,10 +62,10 @@ vehicle_rental/
 
 2. Edit `config/db.php` with your database credentials:
    ```php
-   $host = "localhost";
-   $user = "your_username";
-   $pass = "your_password";
-   $dbname = "your_database";
+   $host = "";
+   $user = "";
+   $pass = "";
+   $dbname = "";
    ```
 
 3. Upload all files to your server

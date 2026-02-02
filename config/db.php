@@ -1,8 +1,8 @@
 <?php
 $host = "localhost";
-$user = "root";
-$pass = "";
-$dbname = "vehicle_renting_system_UP";
+$user = "np03cs4s250049";
+$pass = "ynLGesJfod";
+$dbname = "np03cs4s250049";
 
 $conn = new mysqli($host, $user, $pass, $dbname);
 
